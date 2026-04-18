@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JokeBox 🎭</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-content">
+            <div class="logo">
+                <span class="logo-icon">🎭</span>
+                <div>
+                    <h1>JokeBox</h1>
+                    <p class="subtitle">A new joke every time — no repeats, no apologies.</p>
+                </div>
+            </div>
+        </div>
+        <div class="header-actions">
+            <button id="theme-toggle" class="header-btn" aria-label="Toggle dark mode">
+                <span class="theme-icon">🌙</span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Main -->
+    <main>
+        <!-- Joke Card -->
+        <section class="joke-display">
+            <div id="joke-card" class="joke-card">
+                <div class="skeleton-loader">
+                    <div class="skeleton-line skeleton-title"></div>
+                    <div class="skeleton-line skeleton-text"></div>
+                    <div class="skeleton-line skeleton-text short"></div>
+                </div>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="action-buttons">
+                <button id="next-btn" class="action-btn primary">
+                    <span>🔁</span> Next Joke
+                </button>
+                <button id="copy-btn" class="action-btn">
+                    <span>📋</span> Copy
+                </button>
+                <button id="read-btn" class="action-btn">
+                    <span>🔊</span> Read Aloud
+                </button>
+                <button id="share-btn" class="action-btn">
+                    <span>🐦</span> Share
+                </button>
+            </div>
+        </section>
+
+        <!-- Recent Jokes History -->
+        <section class="history-section">
+            <h2>🕐 Recent Jokes</h2>
+            <div class="history-list" id="history-list">
+                <p class="empty-hint">Your recent jokes will appear here.</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Toast -->
+    <div class="toast" id="toast"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>
